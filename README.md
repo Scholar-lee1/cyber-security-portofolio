@@ -23,7 +23,7 @@ A professional portfolio documenting progression through cyber security fundamen
 
 Solving Bandit Levels 0-34. Real hacking challenges that teach Linux problem-solving through practice.
 
-[→ View Activity 2](/2-bandit/)
+[→ View Activity 2](/2-OverTheWire_Bandit/)
 
 ### 3. Network Security Analysis
 **Status:** Coming Soon
